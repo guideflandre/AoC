@@ -4,8 +4,6 @@
 ## setwd("/home/kingdef/Documents/personal/projects/AoC/2026/R/day4/")
 setwd("/home/guillaumedeflandre/Documents/drive_perso/adventOfCode/AoC/2026/R/day4/")
 
-library(gtools)
-
 input <- readLines("./input.txt")
 
 ## Returns the fewest instructions needed to reprint a barcode
